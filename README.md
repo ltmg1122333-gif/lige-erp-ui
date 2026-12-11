@@ -1,5 +1,7 @@
 # 跨境长安李哥 · 全域智选 ERP
 
+## Cross-Border Lige · Global Smart-Selection ERP
+
 Ozon ERP 界面演示（示例数据）。
 
 打开 `index.html` 即可使用，无需安装。
